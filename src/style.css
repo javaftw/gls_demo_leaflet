@@ -15,3 +15,12 @@ html, body {
   height: 100%;
   width: 100%;
 }
+
+#floater {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  width: 130px;
+  pointer-events: none;
+  z-index: 1000;
+}
