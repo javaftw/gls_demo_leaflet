@@ -34,8 +34,18 @@
   <!-- Vendored plugins (obscure / forked — served from /lib) -->
   <!-- <script src="lib/leaflet.something.js"></script> -->
 
-  <!-- App stylesheet -->
+  <!-- Report dependencies (Turf, leaflet-image, jsPDF) -->
+  <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+  <script src="https://unpkg.com/leaflet-image@0.4.0/leaflet-image.js"></script>
+  <script src="https://unpkg.com/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+  <!-- App stylesheets -->
   <link rel="stylesheet" href="src/style.css" />
+  <link rel="stylesheet" href="src/style/controls.css" />
+  <link rel="stylesheet" href="src/style/popups.css" />
+  <link rel="stylesheet" href="src/style/risk.css" />
+  <link rel="stylesheet" href="src/style/help-modal.css" />
+  <link rel="stylesheet" href="src/style/report.css" />
 </head>
 <body>
   <div id="map"></div>

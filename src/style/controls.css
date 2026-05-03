@@ -1,0 +1,372 @@
+/* ── Custom zoom control ──────────────────────────────────────────────────── */
+
+.cc-zoom {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 10px;
+}
+
+.cc-zoom__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+  color: #333;
+  outline: none;
+}
+
+/* Hover lightens the SVG's own background elements, not the container */
+.cc-zoom__btn:hover svg {
+  filter: brightness(1.25);
+  transition: filter 0.15s;
+}
+
+.cc-zoom__btn:active svg {
+  filter: brightness(1.45);
+}
+
+/* Help button — circular highlight on hover instead of brightness filter */
+.cc-zoom__btn--help {
+  border-radius: 50%;
+  transition: background 0.15s;
+}
+
+.cc-zoom__btn--help:hover {
+  background: rgba(50, 188, 173, 0.15);  /* teal tint */
+}
+
+.cc-zoom__btn--help:hover svg {
+  filter: none;  /* override the generic brightness rule */
+}
+
+.cc-zoom__btn--help:active {
+  background: rgba(50, 188, 173, 0.30);
+}
+
+.cc-zoom__btn--help:active svg {
+  filter: none;
+}
+
+/* Inline SVG fills the full button area */
+.cc-zoom__btn svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* ── Layers panel ─────────────────────────────────────────────────────────── */
+
+.layers-panel {
+  min-width: 186px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+  margin: 10px;
+}
+
+.layers-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #182958;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+}
+
+.layers-panel__title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #fec340;
+}
+
+.layers-panel__arrow {
+  font-size: 16px;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+.layers-panel__body {
+  padding: 4px 0;
+}
+
+.layers-panel__body--collapsed {
+  display: none;
+}
+
+.layers-panel__section {
+  padding: 4px 0;
+}
+
+.layers-panel__section + .layers-panel__section {
+  border-top: 1px solid #ebebeb;
+}
+
+.layers-panel__section-label {
+  margin: 0;
+  padding: 4px 12px 3px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+.layers-panel__item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 5px 12px;
+  cursor: pointer;
+  color: #444;
+  transition: background 0.1s;
+}
+
+.layers-panel__item:hover {
+  background: #f0f4f8;
+}
+
+.layers-panel__item--active {
+  color: #32bcad;
+}
+
+.layers-panel__dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.layers-panel__item--active .layers-panel__dot {
+  background: #32bcad;
+  border-color: #32bcad;
+}
+
+.layers-panel__item-label {
+  line-height: 1.3;
+}
+
+.layers-panel__item-label--link {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 2px;
+}
+
+.layers-panel__item-label--link:hover {
+  color: #32bcad;
+  text-decoration-style: solid;
+}
+
+/* Checkbox-style indicator for data layers (square vs radio dot for base layers) */
+.layers-panel__checkbox {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 2px solid #ccc;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.layers-panel__item--active .layers-panel__checkbox {
+  background: var(--layer-color, #32bcad);
+  border-color: var(--layer-color, #32bcad);
+}
+
+.layers-panel__item--loading {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.layers-panel__item--error .layers-panel__checkbox {
+  background: #e53935;
+  border-color: #e53935;
+}
+
+/* ── Zoom-to-extent button ────────────────────────────────────────────────── */
+
+.layers-panel__zoom-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-left: auto;
+  padding: 2px;
+  background: transparent;
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  color: #aaa;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s, color 0.15s, background 0.15s;
+  pointer-events: none;
+}
+
+.layers-panel__zoom-btn svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Show button on row hover */
+.layers-panel__item:hover .layers-panel__zoom-btn {
+  opacity: 1;
+  color: #32bcad;
+  pointer-events: auto;
+}
+
+/* Keep visible (and teal) when layer is active */
+.layers-panel__item--active .layers-panel__zoom-btn {
+  opacity: 0.6;
+  color: #32bcad;
+  pointer-events: auto;
+}
+
+.layers-panel__item--active .layers-panel__zoom-btn:hover {
+  opacity: 1;
+  background: rgba(50, 188, 173, 0.12);
+}
+
+/* ── Sub-items parent row ─────────────────────────────────────────────────── */
+
+.layers-panel__item--parent {
+  cursor: pointer;
+}
+
+.layers-panel__select-all-btn {
+  flex-shrink: 0;
+  margin-left: auto;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 10px;
+  color: #32bcad;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+  opacity: 0.75;
+  transition: opacity 0.15s;
+}
+
+.layers-panel__select-all-btn:hover {
+  opacity: 1;
+}
+
+.layers-panel__expand-btn {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 9px;
+  line-height: 1;
+  color: #888;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s;
+}
+
+.layers-panel__item--parent:hover .layers-panel__expand-btn {
+  color: #444;
+}
+
+/* ── Sub-list container ───────────────────────────────────────────────────── */
+
+.layers-panel__sub-list {
+  background: rgba(0, 0, 0, 0.025);
+  max-height: 300px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-top: 1px solid #ebebeb;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.layers-panel__sub-list--collapsed {
+  display: none;
+}
+
+.layers-panel__sub-loading {
+  padding: 7px 20px;
+  color: #aaa;
+  font-size: 11px;
+  font-style: italic;
+}
+
+/* ── Sub-item rows ────────────────────────────────────────────────────────── */
+/* Inherits all .layers-panel__item rules; --sub adds indentation + size tweak */
+
+.layers-panel__item--sub {
+  padding-left: 20px;
+  font-size: 12px;
+}
+
+
+/* ── GLS office map marker ────────────────────────────────────────────────── */
+
+.gls-marker {
+  background: none !important;
+  border: none !important;
+  cursor: pointer;
+  transition: transform 0.12s, filter 0.12s;
+}
+
+.gls-marker svg {
+  width: 50px;
+  height: 50px;
+  display: block;
+}
+
+.gls-marker:hover {
+  transform: scale(1.12);
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.45));
+}
+
+/* ── Suburb labels on the map ─────────────────────────────────────────────── */
+
+.suburb-label-wrapper {
+  overflow: visible !important;
+  background: none !important;
+  border: none !important;
+}
+
+.suburb-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font-size: 12pt;
+  font-weight: bold;
+  color: #000;
+  text-shadow:
+    -2px -2px 0 #fff,
+     2px -2px 0 #fff,
+    -2px  2px 0 #fff,
+     2px  2px 0 #fff,
+     0    0   6px #fff;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1;
+}

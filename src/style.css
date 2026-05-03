@@ -20,7 +20,7 @@ html, body {
   position: fixed;
   bottom: 10px;
   left: 10px;
-  width: 130px;
+  width: 180px;
   pointer-events: none;
   z-index: 1000;
 }

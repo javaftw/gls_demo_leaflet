@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "gls_offices",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "Address": "15 Termo Ln, Techno Park, Stellenbosch, 7600", "Phone": "+27 21 880 0388" }, "geometry": { "type": "Point", "coordinates": [ 18.838709858960868, -33.965108507344617 ] } },
+{ "type": "Feature", "properties": { "id": 2, "Address": "339 Hilda St, Hatfield, Pretoria, 0028", "Phone": "+27 12 342 8701" }, "geometry": { "type": "Point", "coordinates": [ 28.234585957673819, -25.747158969543236 ] } },
+{ "type": "Feature", "properties": { "id": 3, "Address": "Victoria Country Club Estate, 18 Montrose Park Blvd, Town Bush Valley, Pietermaritzburg, 3201", "Phone": "+27 33 816 7046" }, "geometry": { "type": "Point", "coordinates": [ 30.335024229078282, -29.573283865210467 ] } }
+]
+}

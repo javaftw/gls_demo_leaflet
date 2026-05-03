@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="11.844448mm"
+   height="11.844448mm"
+   viewBox="0 0 11.844448 11.844448"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="help_icon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="8.6174175"
+     inkscape:cx="-14.273418"
+     inkscape:cy="20.017598"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" /><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-14.786627,-105.63799)"><circle
+       style="fill:#182958;fill-opacity:1;stroke:#32bcad;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="path18"
+       cx="20.708851"
+       cy="111.56021"
+       r="5.7722239" /><path
+       style="font-style:italic;font-weight:bold;font-size:10.9962px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold Italic';fill:#fec340;stroke-width:1.03901;paint-order:fill markers stroke"
+       d="m 21.439067,107.76148 q 0.332893,0 0.558401,0.23087 0.230877,0.23088 0.230877,0.55841 0,0.32752 -0.230877,0.5584 -0.230878,0.23087 -0.558401,0.23087 -0.322154,0 -0.553032,-0.23087 -0.230877,-0.23088 -0.230877,-0.5584 0,-0.32753 0.225508,-0.55841 0.230877,-0.23087 0.558401,-0.23087 z m 0.332893,2.46985 -1.100694,3.81753 q -0.09128,0.32752 -0.09128,0.42953 0,0.0591 0.04832,0.11276 0.04832,0.0483 0.102015,0.0483 0.09128,0 0.182554,-0.0805 0.241616,-0.19866 0.579878,-0.71948 l 0.182554,0.10739 q -0.810755,1.41211 -1.723525,1.41211 -0.349001,0 -0.558401,-0.19329 -0.204031,-0.19867 -0.204031,-0.49934 0,-0.19866 0.09128,-0.50471 l 0.746324,-2.5665 q 0.107385,-0.37047 0.107385,-0.5584 0,-0.11812 -0.102016,-0.2094 -0.102015,-0.0913 -0.2792,-0.0913 -0.08054,0 -0.193293,0.005 l 0.0698,-0.21477 1.820171,-0.2953 z"
+       id="text18"
+       aria-label="i" /></g></svg>

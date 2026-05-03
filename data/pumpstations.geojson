@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "pumpstations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "id": null, "name": "Kayamandi", "flow_ls": 20.0, "head_m": 40, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.84156438920515, -33.930606577346559, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "id": null, "name": "Papegaaiberg", "flow_ls": null, "head_m": null, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.846137569362465, -33.937665522592511, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 3, "id": null, "name": "Kayamandi", "flow_ls": 22.0, "head_m": 140, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.85152100186696, -33.919772520953181, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 4, "id": null, "name": "Paradyskloof 2", "flow_ls": null, "head_m": null, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.86992716361647, -33.963099721209964, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 5, "id": null, "name": "Paradyskloof 2", "flow_ls": 55.0, "head_m": 35, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.867080622149395, -33.959658375362828, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 6, "id": null, "name": "Welgelegen", "flow_ls": 17.0, "head_m": 114, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.865670507855558, -33.950299210619484, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 7, "id": null, "name": "Transfer", "flow_ls": 145.0, "head_m": 45, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.864433724345652, -33.945387369838727, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 8, "id": null, "name": "Rozendal", "flow_ls": 32.0, "head_m": 90, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.89197654198836, -33.930867127010579, 0.0 ] } },
+{ "type": "Feature", "properties": { "fid": 9, "id": null, "name": "Idas Valley 2", "flow_ls": 180.0, "head_m": 53, "suction_res_id": null, "delivery_rs_id": null }, "geometry": { "type": "Point", "coordinates": [ 18.888759587836716, -33.9243989971039, 0.0 ] } }
+]
+}

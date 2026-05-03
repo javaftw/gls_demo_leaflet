@@ -1,0 +1,155 @@
+/* ── Risk colour key legend ────────────────────────────────────────────────── */
+
+.risk-colour-key {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 20px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22), 0 1px 4px rgba(0, 0, 0, 0.1);
+  font-family: system-ui, sans-serif;
+  font-size: 12px;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  transition: opacity 250ms ease, transform 250ms ease;
+  z-index: 1000;
+}
+
+.risk-colour-key.risk-key-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.risk-key-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #182958;               /* matches panel header colour */
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.risk-key-divider {
+  width: 1px;
+  height: 16px;
+  background: #ddd;
+  flex-shrink: 0;
+}
+
+.risk-key-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.risk-key-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.risk-key-label {
+  color: #444;
+  white-space: nowrap;
+}
+
+/* ── Risk View toggle row inside the pipeline sub-list ────────────────────── */
+
+.risk-view-row {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px 6px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.risk-view-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Hide the native checkbox — the styled track replaces it visually */
+.risk-view-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.risk-view-toggle-track {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 26px;
+  height: 14px;
+  border-radius: 7px;
+  background: #ccc;
+  position: relative;
+  transition: background 0.15s;
+}
+
+.risk-view-toggle-track::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  transition: left 0.15s;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+/* Checked state — thumb slides right, track fills with the risk accent */
+.risk-view-toggle:checked ~ .risk-view-toggle-track {
+  background: var(--risk-active-color, #e53935);
+}
+
+.risk-view-toggle:checked ~ .risk-view-toggle-track::after {
+  left: 15px;
+}
+
+/* Disabled state */
+.risk-view-toggle:disabled ~ .risk-view-toggle-track {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.risk-view-toggle:disabled ~ .risk-view-label-text {
+  opacity: 0.35;
+}
+
+.risk-view-label-text {
+  font-size: 10px;
+  color: #888;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: opacity 0.15s;
+}
+
+/* Hover — only when enabled */
+.risk-view-label:has(.risk-view-toggle:not(:disabled)):hover .risk-view-toggle-track {
+  background: #bbb;
+}
+
+.risk-view-label:has(.risk-view-toggle:not(:disabled):checked):hover .risk-view-toggle-track {
+  filter: brightness(1.1);
+}
+
+/* Prevent the row-level cursor:pointer bleeding onto a disabled toggle label */
+.risk-view-label:has(.risk-view-toggle:disabled) {
+  cursor: default;
+}
