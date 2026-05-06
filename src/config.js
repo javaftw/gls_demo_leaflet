@@ -57,13 +57,6 @@ export const CONFIG = {
       subdomains: 'abcd',
       maxZoom: 20,
     },
-    {
-      id: 'stadia-toner-lite',
-      label: 'Stamen Toner Lite',
-      url: 'https://tiles.stadiamaps.com/tiles/stamen_toner_lite/{z}/{x}/{y}{r}.png',
-      attribution: '&copy; <a href="https://stadiamaps.com/">Stadia Maps</a> &copy; <a href="https://stamen.com">Stamen Design</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      maxZoom: 20,
-    },
   ],
 
   // ── Tile sources (legacy — kept for direct reference outside LayersPanel) ─

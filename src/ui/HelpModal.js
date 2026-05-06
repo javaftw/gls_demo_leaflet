@@ -21,7 +21,7 @@ const SECTIONS = [
   {
     heading: '🛰 Base Layers',
     items: [
-      { glyph: '●', text: 'The <strong>Base Layers</strong> panel (top-right) lets you switch the background map. Choose from OpenStreetMap, Esri Satellite, Esri Topo, CartoDB Positron, CartoDB Dark Matter, or Stamen Toner Lite.' },
+      { glyph: '●', text: 'The <strong>Base Layers</strong> panel (top-right) lets you switch the background map. Choose from OpenStreetMap, Esri Satellite, Esri Topo, CartoDB Positron, or CartoDB Dark Matter.' },
       { glyph: '▾', text: 'Click the panel header to collapse or expand it.' },
     ],
   },

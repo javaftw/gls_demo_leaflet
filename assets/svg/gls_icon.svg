@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="14.728296mm"
-   height="7.122797mm"
-   viewBox="0 0 14.728296 7.1227969"
+   width="18.550806mm"
+   height="18.06867mm"
+   viewBox="0 0 18.550806 18.06867"
    version="1.1"
    id="svg1"
    xml:space="preserve"
@@ -23,20 +23,33 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="12.186869"
-     inkscape:cx="27.980937"
-     inkscape:cy="19.6523"
+     inkscape:zoom="4"
+     inkscape:cx="14.125"
+     inkscape:cy="36.375"
      inkscape:window-width="1920"
      inkscape:window-height="1057"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" /><defs
-     id="defs1" /><g
+     inkscape:current-layer="layer1"
+     showgrid="false" /><defs
+     id="defs1"><style>
+    #Spinner {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinner-anim 2s linear infinite;
+    }
+    @keyframes spinner-anim {
+      0%    { transform: rotate(0deg)   scale(1);    opacity: 1; }
+      37.5% { transform: rotate(360deg) scale(1);    opacity: 1; }
+      50%   { transform: rotate(360deg) scale(1.25); opacity: 0; }
+      100%  { transform: rotate(360deg) scale(1.25); opacity: 0; }
+    }
+  </style></defs><g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-13.732124,-109.65114)"><path
+     transform="translate(-11.892443,-104.39823)"><path
        id="path18"
        style="fill:#ffffff;fill-opacity:1;stroke-width:0.388295"
        inkscape:label="GLS_logo"
@@ -53,4 +66,13 @@
        x="17.584467"
        y="112.91897"
        rx="0"
-       ry="0" /></g></svg>
+       ry="0" /><path
+       id="Spinner"
+       style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;fill:#182958;paint-order:stroke fill markers;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+       d="m 18.20782,104.39823 c -3.667576,1.23806 -6.315377,4.7109 -6.315377,8.7912 0,0.62638 0.06249,1.23846 0.181384,1.83037 l 1.285193,-0.25941 c -0.101139,-0.50768 -0.153996,-1.03307 -0.153996,-1.57096 0,-3.51588 2.265893,-6.4905 5.420341,-7.54838 z m 5.923669,0.001 -0.417545,1.24282 c 3.152574,1.05894 5.416723,4.03281 5.416723,7.54735 0,0.53816 -0.05276,1.06356 -0.153995,1.57148 l 1.285192,0.25941 c 0.118934,-0.592 0.181385,-1.20441 0.181385,-1.83089 0,-4.07913 -2.645814,-7.55119 -6.31176,-8.79017 z m -8.228955,14.76913 -0.863513,0.97875 c 1.635413,1.44293 3.781543,2.31976 6.128825,2.31976 2.347361,0 4.493907,-0.87675 6.129341,-2.31976 l -0.863513,-0.97875 c -1.40244,1.23553 -3.245069,1.98386 -5.265828,1.98386 -2.020678,0 -3.862893,-0.74842 -5.265312,-1.98386 z"
+       inkscape:label="Spinner" /><circle
+       style="fill:#000000;stroke:none;stroke-width:0.00229399;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="circle1"
+       cx="21.167971"
+       cy="113.19041"
+       r="0.0216562" /></g></svg>
